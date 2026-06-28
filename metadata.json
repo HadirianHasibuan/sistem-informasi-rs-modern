@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Informasi Rumah Sakit Modern",
+  "description": "Website sistem informasi rumah sakit modern berbasis healthcare digital premium untuk pendaftaran pasien, rekam medis, antrian online, jadwal dokter, dan dashboard manajemen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
